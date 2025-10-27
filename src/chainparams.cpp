@@ -87,10 +87,10 @@ public:
 	consensus.fSimplifiedRewards = true;
 
 	//auxpow
-	consensus.nAuxpowChainId = 0x0001;
-	consensus.nAuxpowStartHeight = std::numeric_limits<uint32_t>::max();
+	consensus.nAuxpowChainId = 0x1000;
+	consensus.nAuxpowStartHeight = 1275000;
 	consensus.fStrictChainId = true;
-	consensus.nLegacyBlocksBefore = std::numeric_limits<uint32_t>::max();
+	consensus.nLegacyBlocksBefore = -1;
 
 	consensus.nRuleChangeActivationThreshold = 720; // 75% from 960
 	consensus.nMinerConfirmationWindow = 960; // nPowTargetTimespan / nPowTargetSpacing * 4
